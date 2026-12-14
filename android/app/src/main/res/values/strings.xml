@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kiwi Voice Pad</string>
+    <string name="transcript_placeholder">Tap the mic and start talking</string>
+
+    <!-- Accent profiles -->
+    <string name="accent_general_nz">General NZ</string>
+    <string name="accent_general_nz_desc">Standard New Zealand English vowel system and Māori loanwords</string>
+    <string name="accent_southland_otago">Southland/Otago</string>
+    <string name="accent_southland_otago_desc">Preserves postvocalic /r/ in NURSE words such as nurse, work, and third</string>
+    <string name="cd_accent_profile">Accent profile: %1$s</string>
+
+    <!-- Navigation and common controls -->
+    <string name="cd_history">History</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Back</string>
+    <string name="reopen_card_button">Open Kiwi Voice Pad</string>
+    <string name="card_closed_hint">Dictation card closed</string>
+
+    <!-- Microphone and waveform -->
+    <string name="cd_mic_idle">Start dictation</string>
+    <string name="cd_mic_listening">Stop dictation</string>
+    <string name="cd_mic_processing">Transcribing audio</string>
+    <string name="status_idle">Tap mic to dictate</string>
+    <string name="status_listening">Listening… tap to stop</string>
+    <string name="status_processing">Transcribing…</string>
+    <string name="cd_waveform">Audio input level</string>
+
+    <!-- Recording feedback & preprocessing notices -->
+    <string name="recording_saved_notice">Saved %1$.1fs mono 16 kHz clip</string>
+    <string name="recording_stopped_background">Recording saved locally when app moved to background</string>
+    <string name="recording_max_duration_reached">Five-minute limit reached — transcribing recording</string>
+    <string name="recording_empty_audio_error">No audio was captured — check your microphone and try again</string>
+    <string name="recording_too_short_error">Recording was shorter than 0.5 seconds after trimming silence</string>
+    <string name="recording_silence_or_noise_error">Only silence or background noise detected — speak closer to the mic</string>
+    <string name="recording_failed_error">Could not access the microphone. Please try again</string>
+    <string name="recording_limit_badge">Max 05:00</string>
+
+    <!-- Loading, progress & retry queue -->
+    <string name="progress_loading_saved_state">Loading saved draft…</string>
+    <string name="progress_preprocessing_audio">Checking &amp; normalising audio…</string>
+    <string name="progress_transcribing_audio">Transcribing speech…</string>
+    <string name="progress_applying_nz_layer">Applying NZ glossary &amp; dictionary…</string>
+    <string name="progress_retrying_queue">Network back — transcribing queued clip (%1$d/%2$d)…</string>
+    <string name="transcription_confidence_percent">Confidence %1$d%%</string>
+    <string name="transcription_empty_result">No speech detected in the recording</string>
+    <string name="transcription_missing_local_file">Local audio file is no longer available</string>
+    <string name="transcription_network_offline">No network connection — queued locally for automatic retry</string>
+    <string name="transcription_network_error">Could not reach transcription server — queued locally for retry</string>
+    <string name="transcription_timeout_error">Transcription timed out — queued locally for retry</string>
+    <string name="transcription_invalid_response">Unexpected response from transcription server</string>
+    <string name="transcription_server_error">Server error (%1$d) — queued locally for retry</string>
+    <string name="transcription_generic_error">Transcription failed — recording preserved locally</string>
+    <string name="transcription_retry_hint">Recording is kept locally. Tap Retry when back online.</string>
+    <string name="retry_queue_status_one">1 recording queued offline — will transcribe automatically when online</string>
+    <string name="retry_queue_status_other">%1$d recordings queued offline — will transcribe automatically when online</string>
+    <string name="retry_queue_completed_one">Queued recording transcribed</string>
+    <string name="retry_queue_completed_other">%1$d queued recordings transcribed</string>
+    <string name="action_retry">Retry</string>
+    <string name="cd_retry_transcription">Retry queued transcription</string>
+
+    <!-- Microphone permission dialogs & first-run explanation -->
+    <string name="mic_permission_first_run_title">Microphone access &amp; privacy</string>
+    <string name="mic_permission_first_run_body">Kiwi Voice Pad only records while you dictate. Your audio is sent securely to the transcription server and deleted right after transcription completes — no account or cloud history.</string>
+    <string name="mic_permission_continue">Continue</string>
+
+    <string name="mic_permission_rationale_title">Microphone access needed</string>
+    <string name="mic_permission_rationale_body">Kiwi Voice Pad records mono audio on your device only while you dictate. Audio is deleted from the server right after transcription. Tap Allow to grant microphone access.</string>
+    <string name="mic_permission_allow">Allow</string>
+    <string name="mic_permission_not_now">Not now</string>
+
+    <string name="mic_permission_denied_title">Microphone permission blocked</string>
+    <string name="mic_permission_denied_body">Microphone access has been permanently denied. Open app settings and enable Microphone permission to record audio.</string>
+    <string name="mic_permission_open_settings">Open Settings</string>
+    <string name="mic_permission_cancel">Cancel</string>
+
+    <!-- Debug audio playback -->
+    <string name="debug_playback_title">Debug audio check</string>
+    <string name="debug_playback_meta">%1$.1fs · %2$d KB</string>
+    <string name="cd_debug_play">Play recorded clip</string>
+    <string name="cd_debug_stop">Stop playback</string>
+    <string name="debug_playback_error">Unable to play recorded audio file</string>
+
+    <!-- Bottom actions & clipboard utilities -->
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="toast_copied_to_clipboard">Copied to clipboard</string>
+    <string name="toast_auto_copied_to_clipboard">Auto-copied to clipboard</string>
+    <string name="toast_clipboard_empty">Clipboard has no text to paste</string>
+    <string name="toast_share_unavailable">No app available to share text</string>
+    <string name="share_transcript_chooser">Share transcript</string>
+    <string name="clear_undo_message">Transcript cleared</string>
+
+    <!-- Metadata and confidence -->
+    <string name="word_count_zero">0 words</string>
+    <string name="word_count_one">1 word</string>
+    <string name="word_count_other">%1$d words</string>
+    <string name="low_confidence_hint_one">1 uncertain word — tap underlined word to review</string>
+    <string name="low_confidence_hint_other">%1$d uncertain words — tap any underlined word to review</string>
+    <string name="review_uncertain_words">Review uncertain words</string>
+    <string name="review_next_uncertain_word">Next uncertain (%1$d/%2$d)</string>
+    <string name="preview_placeholder_transcript">Kia ora, just popping down to Te Whanganui-a-Tara to grab some kai from New World before the southerly reaches Ōtautahi.</string>
+    <string name="preview_uncertain_word">southerly</string>
+    <string name="debug_simulate_low_confidence">Simulate low confidence</string>
+    <string name="debug_low_confidence_sample">Headed down to Invercargill for fush and chips near Bluff before the southerly hit Ōtautahi.</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_engine">Engine</string>
+    <string name="settings_engine_gemini_title">Gemini (Server Proxy)</string>
+    <string name="settings_engine_gemini_desc">Transcribes via server endpoint with NZ English prompt guidance</string>
+    <string name="settings_engine_whisper_title">NZ Whisper (Endpoint)</string>
+    <string name="settings_engine_whisper_desc">Configurable New Zealand fine-tuned Whisper HTTP endpoint</string>
+    <string name="settings_section_dictation">Dictation &amp; Clipboard</string>
+    <string name="settings_auto_copy_title">Auto-copy on completion</string>
+    <string name="settings_auto_copy_desc">Automatically copy finished transcripts to the clipboard</string>
+    <string name="settings_section_accent">Accent Profile</string>
+    <string name="settings_section_glossary">Glossary</string>
+    <string name="settings_glossary_title">New Zealand Glossary</string>
+    <string name="settings_glossary_desc">Towns, suburbs, iwi and hapū, Māori place names with macrons, departments, and local terms</string>
+    <string name="settings_glossary_count">%1$d of %2$d enabled</string>
+    <string name="settings_section_dictionary">Personal Dictionary</string>
+    <string name="settings_dictionary_title">Custom Word Replacements</string>
+    <string name="settings_dictionary_desc">Exact corrections and “sounds like” mappings applied after the glossary</string>
+    <string name="settings_dictionary_count_zero">0 custom entries</string>
+    <string name="settings_dictionary_count_one">1 custom entry</string>
+    <string name="settings_dictionary_count_other">%1$d custom entries</string>
+        <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_privacy_title">Audio handling &amp; storage</string>
+    <string name="settings_privacy_body">Audio is recorded only while you tap the mic, sent securely to the transcription server, and deleted immediately afterward. Transcripts, history, and your personal dictionary stay on this device — no login, no cloud sync, no analytics.</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_about_version_label">Version</string>
+    <string name="settings_about_version_value">0.1.0</string>
+    <string name="settings_about_summary">Compact New Zealand English voice pad. No account, no cloud sync, no overlay.</string>
+    <string name="settings_section_debug">Developer Tools</string>
+    <string name="settings_accuracy_lab_title">Accuracy Lab</string>
+    <string name="settings_accuracy_lab_desc">Record test sentences and compare raw vs corrected transcripts by subgroup</string>
+    <string name="cd_toggle_entry">Toggle %1$s</string>
+    <string name="cd_toggle_auto_copy">Toggle auto-copy on completion</string>
+
+    <!-- Language layer indicators & debug correction log -->
+    <string name="glossary_applied_indicator">Glossary applied</string>
+    <string name="dictionary_applied_indicator">Dictionary applied</string>
+    <string name="glossary_and_dictionary_applied">Glossary &amp; dictionary applied</string>
+    <string name="badge_glossary">Glossary</string>
+    <string name="badge_dictionary">Dictionary</string>
+    <string name="badge_glossary_and_dictionary">Glossary + Dictionary</string>
+    <string name="debug_corrections_title">Debug correction log (%1$d)</string>
+    <string name="debug_corrections_source_glossary">Glossary</string>
+    <string name="debug_corrections_source_dictionary">Personal</string>
+    <string name="debug_corrections_via">via “%1$s”</string>
+    <string name="cd_toggle_correction_log">Toggle correction log</string>
+
+    <!-- Glossary manager -->
+    <string name="glossary_manager_title">New Zealand Glossary</string>
+    <string name="glossary_search_placeholder">Search towns, iwi, Māori terms, brands…</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_add_glossary_entry">Add glossary entry</string>
+    <string name="cd_delete_entry">Delete entry</string>
+    <string name="glossary_category_all">All</string>
+    <string name="glossary_category_places">Places</string>
+    <string name="glossary_category_iwi">Iwi &amp; Hapū</string>
+    <string name="glossary_category_maori">Māori</string>
+    <string name="glossary_category_govt">Gov &amp; Local</string>
+    <string name="glossary_category_brands">Brands</string>
+    <string name="glossary_badge_custom">Custom</string>
+    <string name="glossary_variants_prefix">Matches: %1$s</string>
+    <string name="glossary_sounds_like_prefix">Sounds like: %1$s</string>
+    <string name="glossary_empty_search">No matching glossary entries</string>
+
+    <string name="glossary_add_dialog_title">Add glossary entry</string>
+    <string name="glossary_field_term_label">Preferred term (with macrons)</string>
+    <string name="glossary_field_term_placeholder">e.g. Ōtautahi or Ngāi Tahu</string>
+    <string name="glossary_field_category_label">Category</string>
+    <string name="field_sounds_like_label">Sounds like (optional)</string>
+    <string name="field_sounds_like_placeholder">Comma-separated variants, e.g. oh tah tahi</string>
+    <string name="action_save">Save</string>
+    <string name="action_add">Add</string>
+
+    <!-- Personal dictionary manager & word correction sheet -->
+    <string name="dictionary_manager_title">Personal Dictionary</string>
+    <string name="cd_add_dictionary_entry">Add dictionary replacement</string>
+    <string name="dictionary_empty_hint">No custom replacements yet. Add words or names that are often misheard.</string>
+    <string name="dictionary_add_dialog_title">Add word replacement</string>
+    <string name="dictionary_edit_dialog_title">Edit word replacement</string>
+    <string name="dictionary_field_misheard_label">Misheard word or phrase</string>
+    <string name="dictionary_field_misheard_placeholder">e.g. fush</string>
+    <string name="dictionary_field_replacement_label">Correct replacement</string>
+    <string name="dictionary_field_replacement_placeholder">e.g. fish</string>
+
+    <string name="fix_word_chip">Fix “%1$s”</string>
+    <string name="correction_sheet_title">Correct word</string>
+    <string name="correction_sheet_original">Original: “%1$s”</string>
+    <string name="correction_sheet_sounds_like_placeholder">Optional phonetic hint, e.g. foosh</string>
+    <string name="correction_replace_once">Replace once</string>
+    <string name="correction_always_replace">Always replace this</string>
+    <string name="correction_keep_word">Keep as is</string>
+    <string name="recent_corrections_title">Recent corrections</string>
+    <string name="correction_mode_once">Once</string>
+    <string name="correction_mode_always">Always</string>
+    <string name="action_undo">Undo</string>
+    <string name="cd_undo_correction">Undo correction</string>
+
+    <!-- History screen & draft persistence -->
+    <string name="history_title">History</string>
+    <string name="history_subtitle_count">Last %1$d saved</string>
+    <string name="history_empty_title">No transcripts yet</string>
+    <string name="history_empty_desc">Completed dictations appear here automatically so you can reopen, review, or copy them anytime.</string>
+    <string name="history_clear_all">Clear all</string>
+    <string name="history_clear_dialog_title">Clear all history?</string>
+    <string name="history_clear_dialog_body">This permanently deletes all saved transcripts from this device. Your current draft and personal dictionary stay intact.</string>
+    <string name="history_delete_item_cd">Delete transcript</string>
+    <string name="history_duration_label">%1$.1fs</string>
+    <string name="history_reopened_notice">Loaded from history</string>
+    <string name="settings_section_history">Transcript History</string>
+    <string name="settings_history_title">Saved Transcripts</string>
+    <string name="settings_history_desc">Browse, reopen, or clear your last 50 local transcripts</string>
+    <string name="settings_history_count_zero">0 saved</string>
+    <string name="settings_history_count_one">1 saved</string>
+    <string name="settings_history_count_other">%1$d saved</string>
+
+    <!-- Home-screen widget -->
+    <string name="widget_chur_label">Chur</string>
+    <string name="widget_chur_picker_label">Kiwi Voice Pad · Chur</string>
+    <string name="widget_chur_description">Tap to open Kiwi Voice Pad directly into the dictation card, ready to record.</string>
+    <string name="cd_widget_chur">Chur quick dictation widget</string>
+
+    <!-- Accuracy Lab screen (debug only) -->
+    <string name="accuracy_lab_title">Accuracy Lab</string>
+    <string name="accuracy_lab_debug_badge">Debug only</string>
+    <string name="accuracy_lab_subgroup_label">Accent Subgroup</string>
+    <string name="subgroup_general_nz">General NZ</string>
+    <string name="subgroup_southland_otago">Southland/Otago</string>
+    <string name="subgroup_maori_content">Māori Content</string>
+    <string name="subgroup_noisy_audio">Noisy Audio</string>
+    <string name="subgroup_older_speakers">Older Speakers</string>
+    <string name="accuracy_lab_prompt_label">Reference Transcript</string>
+    <string name="accuracy_lab_reference_placeholder">Enter the expected sentence (before or after recording)</string>
+    <string name="accuracy_lab_use_starter_prompt">Use NZ prompt</string>
+    <string name="accuracy_lab_record_sample">Record Test Sentence</string>
+    <string name="accuracy_lab_stop_and_transcribe">Stop &amp; Transcribe (%1$s)</string>
+    <string name="accuracy_lab_transcribing">Transcribing test audio…</string>
+    <string name="accuracy_lab_side_by_side_title">Raw vs Corrected Comparison</string>
+    <string name="accuracy_lab_raw_label">Raw Transcript</string>
+    <string name="accuracy_lab_corrected_label">Corrected Transcript</string>
+    <string name="accuracy_lab_sample_wer_badge">WER %1$.1f%%</string>
+    <string name="accuracy_lab_sample_needs_ref">Add reference text to compute WER</string>
+    <string name="accuracy_lab_sample_meta">%1$s · %2$.1fs</string>
+    <string name="accuracy_lab_retag_subgroup_label">Sample Subgroup Tag</string>
+    <string name="accuracy_lab_wer_label">Subgroup Word Error Rates</string>
+    <string name="accuracy_lab_wer_separate_note">Reported independently per subgroup — never a single aggregate score</string>
+    <string name="accuracy_lab_wer_placeholder">--%</string>
+    <string name="accuracy_lab_subgroup_counts_zero">0 samples</string>
+    <string name="accuracy_lab_subgroup_counts_one">1 sample · %1$d ref words</string>
+    <string name="accuracy_lab_subgroup_counts_other">%1$d samples · %2$d ref words</string>
+    <string name="accuracy_lab_subgroup_counts_unevaluated_one">1 sample · awaiting reference</string>
+    <string name="accuracy_lab_subgroup_counts_unevaluated_other">%1$d samples · awaiting reference</string>
+    <string name="accuracy_lab_wer_progression">Raw %1$.1f%% → %2$.1f%%</string>
+    <string name="accuracy_lab_worst_words_title">Worst-Performing Words</string>
+    <string name="accuracy_lab_worst_words_empty">Missed words appear here once evaluated samples have reference text.</string>
+    <string name="accuracy_lab_worst_word_stat">%1$d/%2$d missed (%3$.0f%%)</string>
+    <string name="accuracy_lab_substitutions_title">Most Frequent Substitutions</string>
+    <string name="accuracy_lab_substitutions_empty">Substitution pairs appear here when transcripts differ from reference text.</string>
+    <string name="accuracy_lab_substitution_arrow">%1$s → %2$s</string>
+    <string name="accuracy_lab_substitution_count">%1$d×</string>
+    <string name="accuracy_lab_samples_title">Recorded Samples (%1$d)</string>
+    <string name="accuracy_lab_samples_empty">Record at least one test sentence to inspect side-by-side raw and corrected transcripts.</string>
+    <string name="accuracy_lab_export_csv">Export CSV</string>
+    <string name="accuracy_lab_export_chooser">Export Accuracy Lab CSV</string>
+    <string name="accuracy_lab_export_copied_fallback">CSV copied to clipboard</string>
+    <string name="accuracy_lab_clear_all">Clear</string>
+    <string name="accuracy_lab_clear_dialog_title">Clear all Accuracy Lab samples?</string>
+    <string name="accuracy_lab_clear_dialog_body">This removes all locally saved Accuracy Lab recordings metadata and WER results.</string>
+    <string name="cd_delete_accuracy_sample">Delete sample</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Kiwi Voice Pad",
+  "description": "Native Android voice dictation utility for New Zealand English built with Kotlin and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
